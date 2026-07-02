@@ -7,73 +7,73 @@
 ## Pages
 
 ### בית
-https://velaro-87f23f5a.zappy5.app
+https://example.com
 חנות החולצות הרשמית לגוף הגדול. עיצובים אותנטיים, נוחות מושלמת ומראה מחמיא לחובבי הכדורגל. קנה עכשיו את החולצה שתמיד חלמת ללבוש — VELARO.
 
 ### מדריך מידות
-https://velaro-87f23f5a.zappy5.app/fit-guide
+https://example.com/fit-guide
 המדריך שיחסוך לך החזרות. סרטוני מדידה, טבלאות מידות מפורטות וטיפים להתאמה נוחה ומחמיאה למידות גדולות. היכנס כדי למצוא את החולצה המושלמת — VELARO.
 
 ### לוקבוק
-https://velaro-87f23f5a.zappy5.app/lookbook
+https://example.com/lookbook
 השראה אמיתית לאוהדים עם גוף מלא. גלריית לוקים של חולצות כדורגל בעיצובים נועזים, נוחות שאין שנייה לה וסטייל מנצח. בוא לראות את הקולקציה — VELARO.
 
 ### אודות
-https://velaro-87f23f5a.zappy5.app/about
+https://example.com/about
 הכירו את המותג שנולד מאהבה לכדורגל ומחויבות להכלה. אנחנו תופרים תשוקה, נוחות ועיצוב למידות גדולות. גלו למה כולם מדברים על VELARO — הסיפור המלא בפנים.
 
 ### צור קשר
-https://velaro-87f23f5a.zappy5.app/contact
+https://example.com/contact
 יש שאלה על מידה, משלוח או סתם בא לך לדבר כדורגל? צוות VELARO זמין לתת לך שירות אישי ומהיר. שלח הודעה עכשיו ונחזור אליך עם חיוך — VELARO.
 
 ### Products
-https://velaro-87f23f5a.zappy5.app/products
+https://example.com/products
 המוצרים שלנו - VELARO
 
 ### Cart
-https://velaro-87f23f5a.zappy5.app/cart
+https://example.com/cart
 עגלת הקניות שלך
 
 ### Checkout
-https://velaro-87f23f5a.zappy5.app/checkout
+https://example.com/checkout
 תשלום
 
 ### Login
-https://velaro-87f23f5a.zappy5.app/login
+https://example.com/login
 התחברות לקוחות
 
 ### Account
-https://velaro-87f23f5a.zappy5.app/account
+https://example.com/account
 החשבון שלי
 
 ### Order Success
-https://velaro-87f23f5a.zappy5.app/order-success
+https://example.com/order-success
 תודה על ההזמנה
 
 ### Product Detail
-https://velaro-87f23f5a.zappy5.app/product/:slug
+https://example.com/product/:slug
 פרטי המוצר - VELARO
 
 ### Category
-https://velaro-87f23f5a.zappy5.app/category/:slug
+https://example.com/category/:slug
 מוצרים - VELARO
 
 ### תודה שפניתם אלינו
-https://velaro-87f23f5a.zappy5.app/thank-you
+https://example.com/thank-you
 VELARO - תודה שפניתם אלינו
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://velaro-87f23f5a.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://velaro-87f23f5a.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://velaro-87f23f5a.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -102,8 +102,8 @@ E-commerce / Sports Apparel
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://velaro-87f23f5a.zappy5.app/sitemap.xml
-- Robots: https://velaro-87f23f5a.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://velaro-87f23f5a.zappy5.app/llms-full.txt
-- Products (JSON): https://velaro-87f23f5a.zappy5.app/products.json
-- Products (Google Merchant RSS): https://velaro-87f23f5a.zappy5.app/product-feed.xml
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml

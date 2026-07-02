@@ -2,13 +2,13 @@
 
 An online store specializing in football (soccer) jerseys for plus-size customers, offering both large sizes and a wide/relaxed fit. The brand addresses a gap in the sports apparel market by providing stylish, authentic-feeling football shirts that are designed to be comfortable and flattering for bigger body types — combining passion for the sport with inclusive sizing.
 
-Source: https://velaro-87f23f5a.zappy5.app
+Source: https://example.com
 
 ---
 
 ## גלה את חולצות הכדורגל במידות גדולות — VELARO
 
-URL: https://velaro-87f23f5a.zappy5.app
+URL: https://example.com
 Description: חנות החולצות הרשמית לגוף הגדול. עיצובים אותנטיים, נוחות מושלמת ומראה מחמיא לחובבי הכדורגל. קנה עכשיו את החולצה שתמיד חלמת ללבוש — VELARO.
 
 גלה את חולצות הכדורגל במידות גדולות — VELARO
@@ -465,7 +465,7 @@ Description: חנות החולצות הרשמית לגוף הגדול. עיצו�
 
 ## מצא את ההתאמה המושלמת שלך עכשיו — VELARO
 
-URL: https://velaro-87f23f5a.zappy5.app/fit-guide
+URL: https://example.com/fit-guide
 Description: המדריך שיחסוך לך החזרות. סרטוני מדידה, טבלאות מידות מפורטות וטיפים להתאמה נוחה ומחמיאה למידות גדולות. היכנס כדי למצוא את החולצה המושלמת — VELARO.
 
 מצא את ההתאמה המושלמת שלך עכשיו — VELARO
@@ -915,7 +915,7 @@ Description: המדריך שיחסוך לך החזרות. סרטוני מדיד�
 
 ## הלוק הכי שווה שלך על המגרש — VELARO
 
-URL: https://velaro-87f23f5a.zappy5.app/lookbook
+URL: https://example.com/lookbook
 Description: השראה אמיתית לאוהדים עם גוף מלא. גלריית לוקים של חולצות כדורגל בעיצובים נועזים, נוחות שאין שנייה לה וסטייל מנצח. בוא לראות את הקולקציה — VELARO.
 
 הלוק הכי שווה שלך על המגרש — VELARO
@@ -1347,7 +1347,7 @@ Description: השראה אמיתית לאוהדים עם גוף מלא. גלרי
 
 ## הסיפור מאחורי המהפכה בכדורגל — VELARO
 
-URL: https://velaro-87f23f5a.zappy5.app/about
+URL: https://example.com/about
 Description: הכירו את המותג שנולד מאהבה לכדורגל ומחויבות להכלה. אנחנו תופרים תשוקה, נוחות ועיצוב למידות גדולות. גלו למה כולם מדברים על VELARO — הסיפור המלא בפנים.
 
 הסיפור מאחורי המהפכה בכדורגל — VELARO
@@ -1737,7 +1737,7 @@ VELARO חוגגת את קהילת האוהדים, חובבי הסטייל והי
 
 ## דבר איתנו, אנחנו פה בשבילך — VELARO
 
-URL: https://velaro-87f23f5a.zappy5.app/contact
+URL: https://example.com/contact
 Description: יש שאלה על מידה, משלוח או סתם בא לך לדבר כדורגל? צוות VELARO זמין לתת לך שירות אישי ומהיר. שלח הודעה עכשיו ונחזור אליך עם חיוך — VELARO.
 
 דבר איתנו, אנחנו פה בשבילך — VELARO
@@ -2127,7 +2127,7 @@ Description: יש שאלה על מידה, משלוח או סתם בא לך לד�
 
 ## מוצרים
 
-URL: https://velaro-87f23f5a.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - VELARO
 
 מוצרים - VELARO
@@ -2388,7 +2388,7 @@ Description: המוצרים שלנו - VELARO
 
 ## עגלת קניות
 
-URL: https://velaro-87f23f5a.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - VELARO
@@ -2625,7 +2625,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://velaro-87f23f5a.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - VELARO
@@ -3048,7 +3048,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://velaro-87f23f5a.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - VELARO
@@ -3292,7 +3292,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://velaro-87f23f5a.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - VELARO
@@ -3691,7 +3691,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://velaro-87f23f5a.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - VELARO
@@ -3952,7 +3952,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://velaro-87f23f5a.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - VELARO
@@ -4242,7 +4242,7 @@ VELARO מחויבת לשביעות רצון לקוחותיה. מדיניות ז�
 
 ## פרטי המוצר
 
-URL: https://velaro-87f23f5a.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - VELARO
 
 פרטי המוצר - VELARO
@@ -4481,7 +4481,7 @@ Description: פרטי המוצר - VELARO
 
 ## מוצרים
 
-URL: https://velaro-87f23f5a.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - VELARO
 
 מוצרים - VELARO
@@ -4744,7 +4744,7 @@ Description: מוצרים - VELARO
 
 ## מדיניות פרטיות
 
-URL: https://velaro-87f23f5a.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -5025,7 +5025,7 @@ VELARO ("החברה", "אנו", "שלנו") מחויבת להגן על פרטי�
 
 ## הצהרת נגישות
 
-URL: https://velaro-87f23f5a.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -5315,7 +5315,7 @@ VELARO מחויבת להנגיש את השירותים לכלל הציבור. א
 
 ## תנאי שימוש
 
-URL: https://velaro-87f23f5a.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5624,7 +5624,7 @@ VELARO מספקת E-commerce / Sports Apparel דרך האתר. השירותים 
 
 ## תודה שפניתם אלינו
 
-URL: https://velaro-87f23f5a.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: VELARO - תודה שפניתם אלינו
 
 תודה שפניתם אלינו
