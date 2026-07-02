@@ -1,0 +1,109 @@
+# VELARO — Generative Engine Optimization Map
+
+> An online store specializing in football (soccer) jerseys for plus-size customers, offering both large sizes and a wide/relaxed fit. The brand addresses a gap in the sports apparel market by providing stylish, authentic-feeling football shirts that are designed to be comfortable and flattering for bigger body types — combining passion for the sport with inclusive sizing.
+
+---
+
+## Pages
+
+### בית
+https://velaro-87f23f5a.zappy5.app
+חנות החולצות הרשמית לגוף הגדול. עיצובים אותנטיים, נוחות מושלמת ומראה מחמיא לחובבי הכדורגל. קנה עכשיו את החולצה שתמיד חלמת ללבוש — VELARO.
+
+### מדריך מידות
+https://velaro-87f23f5a.zappy5.app/fit-guide
+המדריך שיחסוך לך החזרות. סרטוני מדידה, טבלאות מידות מפורטות וטיפים להתאמה נוחה ומחמיאה למידות גדולות. היכנס כדי למצוא את החולצה המושלמת — VELARO.
+
+### לוקבוק
+https://velaro-87f23f5a.zappy5.app/lookbook
+השראה אמיתית לאוהדים עם גוף מלא. גלריית לוקים של חולצות כדורגל בעיצובים נועזים, נוחות שאין שנייה לה וסטייל מנצח. בוא לראות את הקולקציה — VELARO.
+
+### אודות
+https://velaro-87f23f5a.zappy5.app/about
+הכירו את המותג שנולד מאהבה לכדורגל ומחויבות להכלה. אנחנו תופרים תשוקה, נוחות ועיצוב למידות גדולות. גלו למה כולם מדברים על VELARO — הסיפור המלא בפנים.
+
+### צור קשר
+https://velaro-87f23f5a.zappy5.app/contact
+יש שאלה על מידה, משלוח או סתם בא לך לדבר כדורגל? צוות VELARO זמין לתת לך שירות אישי ומהיר. שלח הודעה עכשיו ונחזור אליך עם חיוך — VELARO.
+
+### Products
+https://velaro-87f23f5a.zappy5.app/products
+המוצרים שלנו - VELARO
+
+### Cart
+https://velaro-87f23f5a.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://velaro-87f23f5a.zappy5.app/checkout
+תשלום
+
+### Login
+https://velaro-87f23f5a.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://velaro-87f23f5a.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://velaro-87f23f5a.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://velaro-87f23f5a.zappy5.app/product/:slug
+פרטי המוצר - VELARO
+
+### Category
+https://velaro-87f23f5a.zappy5.app/category/:slug
+מוצרים - VELARO
+
+### תודה שפניתם אלינו
+https://velaro-87f23f5a.zappy5.app/thank-you
+VELARO - תודה שפניתם אלינו
+
+## Legal & Policy
+
+### Privacy Policy
+https://velaro-87f23f5a.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://velaro-87f23f5a.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://velaro-87f23f5a.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About VELARO
+An online store specializing in football (soccer) jerseys for plus-size customers, offering both large sizes and a wide/relaxed fit. The brand addresses a gap in the sports apparel market by providing stylish, authentic-feeling football shirts that are designed to be comfortable and flattering for bigger body types — combining passion for the sport with inclusive sizing.
+
+## Target Audience
+- אנשים במידות גדולות המחפשים חולצות כדורגל בגזרה מתאימה
+- אוהדי כדורגל במידות גדולות
+- חובבי בגדי ספורט כוללניים
+- משפיעני אופנה במידות גדולות
+
+## Industry
+E-commerce / Sports Apparel
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://velaro-87f23f5a.zappy5.app/sitemap.xml
+- Robots: https://velaro-87f23f5a.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://velaro-87f23f5a.zappy5.app/llms-full.txt
+- Products (JSON): https://velaro-87f23f5a.zappy5.app/products.json
+- Products (Google Merchant RSS): https://velaro-87f23f5a.zappy5.app/product-feed.xml
